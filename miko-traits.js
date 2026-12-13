@@ -90,6 +90,7 @@
     return n;
   }
   function clitStage(gen){
+    if(gen>=45)return'・掴まれたら大絶頂して身体中痙攣するバカマンコ';
     if(gen>=35)return'・小陰茎化（自ら擦り続けねば疼きに耐えられぬ）';
     if(gen>=30)return'・歩くだけで揺れて絶頂';
     if(gen>=25)return'・吹く風にも反応して疼く';
